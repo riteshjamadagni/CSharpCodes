@@ -13,17 +13,17 @@ namespace SoftTechPractice
             //Pattern 1:
 
             //          *
-            //          **
-            //          ***
-            //          ****
-            //          *****
+            //          * *
+            //          * * *
+            //          * * * *
+            //          * * * * *
 
             Console.WriteLine("Pattern 1:");
             for (int i = 1; i <= num; i++)
             {
                 for (int j = 1; j <= i; j++)
                 {
-                    Console.Write("*");
+                    Console.Write("* ");
                 }
                 Console.WriteLine();
             }
@@ -34,10 +34,10 @@ namespace SoftTechPractice
         {
             //Pattern 2:
 
-            //          *****
-            //          ****
-            //          ***
-            //          **
+            //          * * * * *
+            //          * * * *
+            //          * * *
+            //          * *
             //          *
 
             Console.WriteLine("Pattern 2:");
@@ -45,7 +45,7 @@ namespace SoftTechPractice
             {
                 for (int j = 1; j <= i; j++)
                 {
-                    Console.Write("*");
+                    Console.Write("* ");
                 }
                 Console.WriteLine();
             }
@@ -56,17 +56,17 @@ namespace SoftTechPractice
         {
             //Pattern 3:
 
-            //          *****
-            //           ****
-            //            ***
-            //             **
-            //              *
+            //          * * * * *
+            //            * * * *
+            //              * * *
+            //                * *
+            //                  *
             Console.WriteLine("Pattern 3:");
             for (int i = 1; i <= num; i++)
             {
                 for (int j = 1; j <= i; j++)
                 {
-                    Console.Write("*");
+                    Console.Write("* ");
                 }
                 Console.WriteLine();
             }
