@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -10,26 +10,38 @@ namespace SoftTechPractice
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Enter Size Of an Array:");
-            int n = int.Parse(Console.ReadLine());
+            Console.WriteLine("Enter Size of an Array:");
+            int size = int.Parse(Console.ReadLine());
+            int[] arr = new int[size];
 
-            int[] a = new int[n];
-
-            Console.WriteLine("Enter Numbers in Array:");
-            for(int i=0;i<n;i++)
+            Console.WriteLine("Enter Numbers in an Array:");
+            for (int i = 0; i < size; i++)
             {
-                a[i] = int.Parse(Console.ReadLine());
+                arr[i] = int.Parse(Console.ReadLine());
             }
-            Console.WriteLine("Leaders:");
-            for (int i = 0; i < n-1; i++)
+
+            Console.WriteLine("Array:");
+            for (int i = 0; i < size; i++)
             {
-                for (int j = i+1; j < n; j++)
+                Console.Write(arr[i] + " ");
+            }
+
+            Console.WriteLine("\nArray Leaders:");
+            for (int i = 0; i < size; i++)
+            {
+                bool isLeader = true;
+                for (int j = i + 1; j < size; j++)
                 {
-                    if (a[i] < a[j] || j==(n-1))
-                        Console.Write($"{a[j]} ");
+                    if (arr[i] < arr[j])
+                    {
+                        isLeader = false;
                         break;
+                    }
                 }
+                if (isLeader)
+                    Console.Write(arr[i] + " ");
             }
+
 
         }
     }
